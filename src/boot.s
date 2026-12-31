@@ -3,10 +3,10 @@
     multiboot-compliant bootloader (in this case GNU GRUB can recognize, load, and hand control to it*/
 
 /* Constants for the multiboot header */
-.set ALIGN,   1<<0 /* Align loaded modules on page boundaries */
-.set MEMINFO, 1<<1 /* provide memory map */
-.set FLAGS, ALIGN | MEMINFO /* multiboot flag field*/
-.set MAGIC, 0x1BADB002 /* lets bootloader find the header */
+.set ALIGN,    1<<0 /* Align loaded modules on page boundaries */
+.set MEMINFO,  1<<1 /* provide memory map */
+.set FLAGS,    ALIGN | MEMINFO /* multiboot flag field*/
+.set MAGIC,    0x1BADB002 /* lets bootloader find the header */
 .set CHECKSUM, -(MAGIC + FLAGS) /* checksum of above to prove to bootloader that the signature is a valid multiboot header*/
 
 /* 
